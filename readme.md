@@ -1,4 +1,4 @@
-# Project Title
+# Project Title - This is my project.
 
 A short description of your project goes here. Explain what it does, why it’s useful, and who it’s for.
 
